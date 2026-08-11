@@ -1,0 +1,10 @@
+{
+  "name": "cinema-ai-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "express": "^5.1.0",
+    "@fal-ai/client": "^1.7.0"
+  }
+}
